@@ -1,0 +1,1071 @@
+{
+  "version": "2026-12-29T04:49:52.808Z",
+  "shows": [
+    {
+      "id": "sound-affects",
+      "title": "(((Sound Affects)))",
+      "kind": "Music",
+      "time": "Tue 11:00pm-12:00am",
+      "hosts": "Jim Kempes, Keven Atoms",
+      "description": "Hosts Jim and Keven examine how \"music makes the world go around\" (and vice-versa), exploring and discussing relevant history, science, culture and more through the prism of music."
+    },
+    {
+      "id": "500-gigabytes",
+      "title": "500 Gigabytes",
+      "kind": "Music",
+      "time": "Sun 5:00pm-6:00pm",
+      "hosts": "Jason Poole",
+      "description": "500 Gigabytes is a musical variety show that seeks thematic connections between songs from different genres throughout the 20th Century and beyond.",
+      "artwork": "/media/thumb/640/shows/500-gigabytes/14317567_10209030135204153_7680867420421927965_n.jpg"
+    },
+    {
+      "id": "acoustic-coffeehouse",
+      "title": "Acoustic Coffeehouse",
+      "kind": "Music",
+      "time": "Mon 3:00pm-4:00pm",
+      "hosts": "David Townsend",
+      "description": "A mix of traditional and contemporary Folk music from North America, England, Ireland and Scotland.",
+      "artwork": "/media/thumb/640/shows/acoustic-coffeehouse/pexels-qu_c-b_o-2118045.jpg"
+    },
+    {
+      "id": "afreesol-radio",
+      "title": "AfreeSōl Radio",
+      "kind": "Music",
+      "time": "Fri 7:00pm-8:00pm",
+      "hosts": "Niema Neteri",
+      "description": "Niema Neteri is AfreeSōl. Award-winning Educator, Dancer, Artist, Activist, Mother, Wife, and Loctician, Niema brings her unique perspective to WAYO weekly as she unpacks the issues of our time. She synthesizes activism, artistry, and education into a philosophic expression she coined AfreeSōl Dynamic. Tune in Friday’s 7 p.m.- 8 p.m. EST"
+    },
+    {
+      "id": "all-systems-open",
+      "title": "All Systems Open",
+      "kind": "Music",
+      "time": "Sat 7:00pm-9:00pm",
+      "hosts": "Chad Oliveiri",
+      "description": "**body music, no wave, new synth, old synth, head-scratchers of all stripes**",
+      "artwork": "/media/thumb/640/shows/all-systems-open/036-john-travolta-theredlist.jpg"
+    },
+    {
+      "id": "are-friends-electric",
+      "title": "Are Friends Electric?",
+      "kind": "Music",
+      "time": "Sun 8:00am-10:00am",
+      "hosts": "Chris Young",
+      "description": "Catchy, dancey, and robotic electronic music through the ages - including pop, new wave, post-punk, and various veins of electronica - whatever that means. You can contact host Chris Young via this form: https://goo.gl/forms/bCHmBL8o3BhUcaRi1",
+      "artwork": "/media/thumb/640/shows/are-friends-electric/japanese-retro-futurism-003.jpg"
+    },
+    {
+      "id": "audio-tourist",
+      "title": "Audio Tourist, The",
+      "kind": "Music",
+      "time": "Sun 8:00pm-9:00pm",
+      "hosts": "Jeff Suszczynski",
+      "description": "A weekly radio show, taking listeners to a new place in space and/or time, hosted by Jeff Suszczynski.\n\nBroadcast live every Sunday night from 8-9p on WAYO 104.3FM in Rochester, NY, and streaming live online around the world at wayofm.org/listen-live."
+    },
+    {
+      "id": "betwixt-tale-and-tell",
+      "title": "Betwixt Tale and Tell",
+      "kind": "Talk",
+      "time": "Sun 11:00pm-12:00am",
+      "hosts": "El'li Zaethe",
+      "description": "Welcome you are now Betwixt Tale and Tell! A TRPG variety show where I, your host, will take you on solo adventures through wonder and fortune, have open discussions on and of the topics of the TRPG world, guest speakers, and even campaigns with guest players. Music will accompany game play ambiently throughout the show for atmosphere and emersion, with invitation to listeners to interact with the show via texting and/or calling in. Come and play and listen!",
+      "artwork": "/media/thumb/640/shows/betwixt-tale-and-tell/BTT1_0.png"
+    },
+    {
+      "id": "beyond-door",
+      "title": "Beyond The Door",
+      "kind": "Music",
+      "time": "Tue 10:00am-11:00am",
+      "hosts": "Luke Cornwell, Charger of Leo",
+      "description": "",
+      "artwork": "/media/thumb/640/shows/beyond-door/1795538565-b64ab7-btd_text.jpg"
+    },
+    {
+      "id": "book-club",
+      "title": "Book Club",
+      "kind": "Music",
+      "time": "Mon 9:00am-10:00am",
+      "hosts": "Frances de Lyra Barker",
+      "description": "Music mentioned in literature to create setting and mood, no reading required.",
+      "artwork": "/media/thumb/640/shows/book-club/book_club2.png"
+    },
+    {
+      "id": "born-inside-belly",
+      "title": "Born Inside The Belly",
+      "kind": "Music",
+      "time": "Wed 1:00pm-2:00pm",
+      "hosts": "Lars Feldman",
+      "description": "Provocative rock for all time (and other musics for what ails us subject to whims,passions,obsessions and whatever I find that week.)",
+      "artwork": "/media/thumb/640/shows/born-inside-belly/IMG_20190325_154436456.jpg"
+    },
+    {
+      "id": "cosmic-debris",
+      "title": "Cosmic Debris",
+      "kind": "Music",
+      "time": "Mon 10:00am-11:00am",
+      "hosts": "Joseph Paladino",
+      "description": "I want to smash my face into that goddamn radio.\n\nRIYL - all ages hardcore matinee shows, cover songs, drunken lullabies, Hank the pigeon, impossible dreams, locked grooves, late nights, mixtapes, side quests, smoke signals, suburban myths, that song."
+    },
+    {
+      "id": "cosmik-ark",
+      "title": "Cosmik Ark",
+      "kind": "Music",
+      "time": "Sat 5:00pm-6:00pm",
+      "hosts": "Don TItan",
+      "description": "Expertly curated freeform music based around a weekly theme.",
+      "artwork": "/media/thumb/640/shows/cosmik-ark/lesage3.jpg"
+    },
+    {
+      "id": "crush-hour",
+      "title": "CRUSH Hour",
+      "kind": "Music",
+      "time": "Mon 8:00am-9:00am",
+      "hosts": "Christopher Rush",
+      "description": "Amplifying Voices, Empowering Change. Connecting with leaders working to make Rochester a better place.",
+      "artwork": "/media/thumb/640/shows/crush-hour/FullLogo_Transparent.png"
+    },
+    {
+      "id": "culture-bubbles",
+      "title": "Culture Bubbles",
+      "kind": "Music",
+      "time": "Thu 9:00pm-10:00pm",
+      "hosts": "Cousin Nubbin",
+      "description": "You know that feeling? It's not deja vu, you swear it's real, not a brainchem fork, you're sure you hear that thing but you heard something just like it some while ago. That's what it is, it's a throughline.",
+      "artwork": "/media/thumb/640/shows/culture-bubbles/cultbubbfront.jpg"
+    },
+    {
+      "id": "damaged-reflections",
+      "title": "Damaged Reflections",
+      "kind": "Music",
+      "time": "Thu 7:00pm-8:00pm",
+      "hosts": "Josh Morris",
+      "description": "Psych, folk, and underground sounds.",
+      "artwork": "/media/thumb/640/shows/damaged-reflections/IMG_0318.JPG"
+    },
+    {
+      "id": "darkest-hour",
+      "title": "Darkest Hour",
+      "kind": "Music",
+      "time": "Mon 6:00pm-7:00pm",
+      "hosts": "Luke Coy",
+      "description": ""
+    },
+    {
+      "id": "decades",
+      "title": "Decades",
+      "kind": "Music",
+      "time": "Tue 3:00pm-5:00pm",
+      "hosts": "Ed Downey",
+      "description": "Ed Downey's Music Show"
+    },
+    {
+      "id": "electronic-angst",
+      "title": "Electronic Angst",
+      "kind": "Music",
+      "time": "Sun 10:00pm-11:00pm",
+      "hosts": "Adam Roszczyk",
+      "description": "Longing is universal. Come commiserate in the same angsty feeling across different languages and electronically-influenced genres.",
+      "artwork": "/media/thumb/640/shows/electronic-angst/Electronic_Angst_Post_Temp.png"
+    },
+    {
+      "id": "emotional-independence",
+      "title": "Emotional Independence",
+      "kind": "Music",
+      "time": "Thu 10:00am-11:00am",
+      "hosts": "Karl Tashjian",
+      "description": "DJ Karl with a K plays a selection of emo and indie rock, with a mix of midwestern emo and math rock sprinkled in. Also sometimes verging into genres of indie pop, electronica, folk, post folk, lo fi, shoegaze, and bedroom pop.",
+      "artwork": "/media/thumb/640/shows/emotional-independence/PXL_20260429_161035379.jpg"
+    },
+    {
+      "id": "ether-transmissions",
+      "title": "Ether Transmissions",
+      "kind": "Music",
+      "time": "Tue 9:00am-10:00am",
+      "hosts": "Jenn Libby",
+      "description": "Theme-based radio show featuring music from various genres: 80s, goth, new wave, punk, classic country, Americana, experimental, oddities, etc . . .",
+      "artwork": "/media/thumb/640/shows/ether-transmissions/ET-Logo-2-1.jpg"
+    },
+    {
+      "id": "exciting-sounds",
+      "title": "exciting sounds!",
+      "kind": "Music",
+      "time": "Sun 1:00pm-2:00pm",
+      "hosts": "JT Fitzgerald",
+      "description": "new and classic sounds of attitude music - brought to you by excitement!",
+      "artwork": "/media/thumb/640/shows/exciting-sounds/generic_sq.jpg"
+    },
+    {
+      "id": "extra-life-music",
+      "title": "Extra Life Music",
+      "kind": "Music",
+      "time": "Mon 11:00am-12:00pm",
+      "hosts": "Chris O'Brian",
+      "description": "A music show with a wide range! New tunes, old tunes, classics from my life playlist, things you've never heard, rare cuts and danceable favorites!"
+    },
+    {
+      "id": "fantastic-voyage",
+      "title": "Fantastic Voyage",
+      "kind": "Music",
+      "time": "Mon 9:00pm-10:00pm",
+      "hosts": "Jason Wilder",
+      "description": "cosmically inclined soundtrack for space adventurers, stargazers or just to float in space to with a dash of ephemera\n\nfor or more information: Fantastic.Voyage",
+      "artwork": "/media/thumb/640/shows/fantastic-voyage/20260402-tbe-02.gif"
+    },
+    {
+      "id": "fast-forward-rewind",
+      "title": "Fast Forward / Rewind",
+      "kind": "Music",
+      "time": "Wed 9:00pm-10:00pm",
+      "hosts": "Brian Moffitt",
+      "description": "Fast Forward to Future Frequencies\n\nRewind to the Rhizomes of Rhythms past\n\nTune in to music I just discovered\n\n  whether it was released yesterday\n\n    or before you and I were born\n\nAn eclectic musical adventure awaits…\n\nfacebook.com/WAYOfmFFRW",
+      "artwork": "/media/thumb/640/shows/fast-forward-rewind/fb_cover_4.jpg"
+    },
+    {
+      "id": "file-under-popular",
+      "title": "File Under Popular",
+      "kind": "Music",
+      "time": "Tue 1:00pm-3:00pm",
+      "hosts": "DJ Sinimin, Jack Porcello",
+      "description": "A variety of music, from Americana and folk inspired to experimental and cultivated. Some good old-fashioned rock thrown in the mix as well. Local artists showcased when possible. Tuesdays, 1-3 pm EST.\n\nBeginning in May of 2016, I embarked on this new endeavor at the suggestion of my friend Aprille Rolle, host of Roc Soup. She invited me the year before, but health problems delayed my entrance (fashionably).\n\nStarting on Saturday mornings, my show was gentler. I was then moved to Mondays at…",
+      "artwork": "/media/thumb/640/shows/file-under-popular/brain-music-health-memory_0.jpg"
+    },
+    {
+      "id": "my-apartment-above-deli",
+      "title": "From My Apartment Above The Deli",
+      "kind": "Music",
+      "time": "Thu 2:00pm-3:00pm",
+      "hosts": "Peter Morticelli",
+      "description": "A Garage Band fantasy that focuses on the music, the artists and the lifestyle of the mid to late 1960’s. Featuring conversations, interviews and anecdotes drawn from the host’s 50 years in the music business, the line between reality and imagination becomes blurred by the use of condiments.\n\nTalk   Music   Garage  ’60’s Rock",
+      "artwork": "/media/thumb/640/shows/my-apartment-above-deli/APT_ABOVE_DELI_ARTWORK_1.jpeg"
+    },
+    {
+      "id": "geek-girl-talk",
+      "title": "Geek Girl Talk",
+      "kind": "Talk",
+      "time": "Sun 10:00am-11:00am",
+      "hosts": "Laura Cadena",
+      "description": ""
+    },
+    {
+      "id": "genius-lab-radio",
+      "title": "GENIUS LAB RADIO",
+      "kind": "Music",
+      "time": "Thu 6:00am-8:00am",
+      "hosts": "Shamar Beverly",
+      "description": "Been curating vibes since 17' \n\n IG@geniuslabradio \n\nThursday's 6 am - 8 am Every Week !",
+      "artwork": "/media/thumb/640/shows/genius-lab-radio/33312444_1062440537242760_1097619359674662912_n.jpg"
+    },
+    {
+      "id": "gospel-hours-power-pastorcd",
+      "title": "Gospel Hours of Power With PastorCD",
+      "kind": "Music",
+      "time": "Sat 8:00am-10:00am",
+      "hosts": "Christopher McClary",
+      "description": "Classic and current gospel music as well as performances and interviews with local luminaries."
+    },
+    {
+      "id": "graphic-ear",
+      "title": "Graphic Ear",
+      "kind": "Music",
+      "time": "Thu 5:30pm-7:00pm",
+      "hosts": "Carolyn Fisher, Clifton Wood",
+      "description": "Each week, we welcome a visual artist into the studio.\n\nWe chat about whatever's on their mind & play the music they love.\n\nThe show sounds wonderful, thanks to our great team:  Carolyn, Jacob, Jenn, Maya, Phil & Thatcher\n\nAnd of course, our fierce feline leader, Beckett Wood.\n\nPast episode highlight (from 10/20/16) in memory of Brooke Sharp Millecchia:\n\n*In this edition of Graphic Ear on WAYO 104.3 FM we talk to Brooke Millecchia about her functional ceramics, her process, a fellow artist…",
+      "artwork": "/media/thumb/640/shows/graphic-ear/graphic_ear_splatter.jpg"
+    },
+    {
+      "id": "groove-gardens",
+      "title": "Groove Gardens",
+      "kind": "Music",
+      "time": "Wed 8:00am-9:00am",
+      "hosts": "Lili",
+      "description": "From vintage disco to house re-mixes to current electronic,\n\nGroove Gardens is a potpourri of dance music.",
+      "artwork": "/media/thumb/640/shows/groove-gardens/GrooveGardens_833x300.png"
+    },
+    {
+      "id": "headspace",
+      "title": "Headspace",
+      "kind": "Other",
+      "time": "Fri 12:00am-1:00am",
+      "hosts": "Team Headspace",
+      "description": "Sounds & Stuff",
+      "artwork": "/media/thumb/640/shows/headspace/headspacev2.jpg"
+    },
+    {
+      "id": "high-pitched-cavitation",
+      "title": "High Pitched Cavitation",
+      "kind": "Music",
+      "time": "Sat 11:00pm-12:00am",
+      "hosts": "Colonel Parmisan",
+      "description": "Showcasing the improvisations of Phish.",
+      "artwork": "/media/thumb/640/shows/high-pitched-cavitation/img373.jpg"
+    },
+    {
+      "id": "hopefully-sing-along-variety-show",
+      "title": "Hopefully! A Sing-Along Variety Show",
+      "kind": "Music",
+      "time": "Mon 4:00pm-5:00pm",
+      "hosts": "Mariah Sweet, Zachariah Henzel",
+      "description": ""
+    },
+    {
+      "id": "deep-end",
+      "title": "In The Deep End",
+      "kind": "Music",
+      "time": "Mon 12:00pm-1:00pm",
+      "hosts": "Zack Randall",
+      "description": ""
+    },
+    {
+      "id": "introvert-extract",
+      "title": "Introvert Extract",
+      "kind": "Music",
+      "time": "Thu 12:00am-2:00am",
+      "hosts": "Brian David",
+      "description": "One thing I've learned about music fans is that they love to talk about the music they love. Introvert Extract gives music fans a platform to pick out a playlist and curate it for the rest of the world. If you would like to be a guest curator, email me at sockhead@gmail.com . If there is no guest, I'll play the music that's been moving me at the moment.",
+      "artwork": "/media/thumb/640/shows/introvert-extract/alf_radio1_0.png"
+    },
+    {
+      "id": "judgmental-lectures",
+      "title": "Judgmental Lectures",
+      "kind": "Music",
+      "time": "Thu 8:00pm-9:00pm",
+      "hosts": "Derek Sapienza, Patrick Doyle",
+      "description": "Music show hosted by Patrick Doyle & Derek Sapienza"
+    },
+    {
+      "id": "jump-blues",
+      "title": "Jump Blues",
+      "kind": "Music",
+      "time": "Tue 8:00pm-10:00pm",
+      "hosts": "Dave Ziebarth",
+      "description": "Jump Blues is an exploration of the wide-range of eras and styles which encompass the Blues genre, 100 years of American music. That includes Country Blues, Electric Blues, Zydeco, Boogie-Woogie, and Blues Rock, however the common thread will be uptempo tunes which you can dance to and might hear in a Juke Joint or roadhouse. Always seeking national and local Rochester-area talent to share their music LIVE during the show!   Email Dave at (JumpBlues @ wayofm.org)\n\nEpisodes…",
+      "artwork": "/media/thumb/640/shows/jump-blues/_Carolyn.jpg"
+    },
+    {
+      "id": "junk-culture",
+      "title": "Junk Culture",
+      "kind": "Music",
+      "time": "Mon 7:00pm-9:00pm",
+      "hosts": "Brad Lewis",
+      "description": "New wave haircuts, power pop Rickenbackers, punk singers and psychedelic rock.  Two hours of the finest underground pop 1982 has to offer.  It all makes sense in context.\n\nhttps://www.mixcloud.com/brad-lewis5/"
+    },
+    {
+      "id": "juxtaposed-soliloquies-elaborated",
+      "title": "Juxtaposed Soliloquies, Elaborated....",
+      "kind": "Music",
+      "time": "Sun 11:00am-12:00pm",
+      "hosts": "Matt Shackelford",
+      "description": "mixing various genres of music with spoken word fragments to create a multi-dimensional alternative to traditional narrative."
+    },
+    {
+      "id": "k-week",
+      "title": "K-Week",
+      "kind": "Music",
+      "time": "Thu 4:00pm-5:00pm",
+      "hosts": "Scarlett Court",
+      "description": ""
+    },
+    {
+      "id": "keep-dreaming-wake",
+      "title": "Keep Dreaming | Wake Up",
+      "kind": "Music",
+      "time": "Tue 6:00am-8:00am",
+      "hosts": "Kate Stathis",
+      "description": "Keep Dreaming (6:00-7:00 am)\n\nMoods and atmospheres to accompany dreaming into waking\n\nWake Up (7:00-8:00 am):\n\nAn energizing mix of genres and beats to start the day",
+      "artwork": "/media/thumb/640/shows/keep-dreaming-wake/sunrise.jpg"
+    },
+    {
+      "id": "kryptic-pop-thrills",
+      "title": "Kryptic Pop Thrills",
+      "kind": "Music",
+      "time": "Fri 11:00am-12:00pm",
+      "hosts": "Kameron Ackerman",
+      "description": "Spanning time throughout the 1980s.  Dipping tentatively backwards into the 1970s on occasion.  Tipping a hat forward into the 1990s even less frequently.",
+      "artwork": "/media/thumb/640/shows/kryptic-pop-thrills/KPT2_1.JPG"
+    },
+    {
+      "id": "laffeyett-cafe",
+      "title": "Laffeyett Cafe",
+      "kind": "Music",
+      "time": "Fri 5:00pm-7:00pm",
+      "hosts": "Cello Brown",
+      "description": "Cello Brown's Music Show"
+    },
+    {
+      "id": "live-wayo",
+      "title": "Live @ WAYO!",
+      "kind": "Music",
+      "time": "Sun 2:00pm-3:00pm",
+      "hosts": "Riczi Kovacs, Jarret Whetstone, Max Kelley",
+      "description": "Live @ WAYO seeks to bring local Rochester and touring bands in to the WAYO studios for live, on-air performances and interviews with a rotating cast of WAYO DJ hosts. The performances are also recorded on video, available on the WAYO YouTube channel at https://www.youtube.com/@wayoradio.\n\nIf you are in a band and are interested in performing on the show, please send an email to info@wayofm.org and include an audio sample(s).",
+      "videos": [
+        {
+          "title": "Abodes - Live @ WAYO (3/1/2026)",
+          "id": "TUZuNBiLgs0"
+        },
+        {
+          "title": "Slick Mick and the Novatones - Live @ WAYO (2/15/2026)",
+          "id": "8-UvHtHviT0"
+        },
+        {
+          "title": "Courtyard - Live @ WAYO (02/01/2026)",
+          "id": "ek1le6LQENk"
+        },
+        {
+          "title": "Crush The Junta - Live @ WAYO (1/11/2026)",
+          "id": "9r9exthkwoY"
+        },
+        {
+          "title": "The Thriffs - Live @ WAYO (11/9/2025)",
+          "id": "JWuorF9K-b8"
+        },
+        {
+          "title": "Rayanna And The Feral Dogs - Live @ WAYO (11/2/2025)",
+          "id": "6T_sRQx2x94"
+        },
+        {
+          "title": "East Esker - Live @ WAYO (10/26/2025)",
+          "id": "sbnGTNNe0FQ"
+        },
+        {
+          "title": "Whammer Jammer - Live @ WAYO",
+          "id": "FSkzj9WQIGU"
+        },
+        {
+          "title": "Luxury Suite - Live @ WAYO (9/28/2025)",
+          "id": "osrfDBEQsOs"
+        },
+        {
+          "title": "Brainwash Victim - Live @ WAYO (9/21/2025)",
+          "id": "Jn2luWpUoB4"
+        },
+        {
+          "title": "Chores - Live @ WAYO (9/14/2025)",
+          "id": "DbEIn7pNtzw"
+        },
+        {
+          "title": "Make It Stop - Live @ WAYO (8/31/2025)",
+          "id": "dcu4Gzw09vc"
+        },
+        {
+          "title": "XYZ - Live @ WAYO (8/24/2025)",
+          "id": "Q9HEAtwg2l4"
+        },
+        {
+          "title": "Crossing Out Live @ WAYO (8/17/2025)",
+          "id": "o6ptxUQpPoM"
+        },
+        {
+          "title": "Stress Dolls - Live @ WAYO (7/13/2025)",
+          "id": "bdDK6fqEbiQ"
+        },
+        {
+          "title": "Debatably Stable - Live @ WAYO (7/6/2025)",
+          "id": "pHIserwUFic"
+        },
+        {
+          "title": "The Chinchillas - Live @ WAYO (6/29/2025)",
+          "id": "rJGRbUuq4qM"
+        },
+        {
+          "title": "Darwin - Live @ WAYO (6/22/2025)",
+          "id": "u-TwXqZ5uGI"
+        },
+        {
+          "title": "The Turbulents - Live @ WAYO (6/1/2025)",
+          "id": "XPkxRqUwVUw"
+        },
+        {
+          "title": "Putz - Live @ WAYO (5/25/2025)",
+          "id": "sYb9w_NwmVk"
+        },
+        {
+          "title": "Bug Day - Live @ WAYO (5/04/2025)",
+          "id": "QJBgI6jkiAY"
+        },
+        {
+          "title": "Bellwether Breaks - Live @ WAYO (4/27/2025)",
+          "id": "Cr6Hp-J4UeA"
+        },
+        {
+          "title": "Jerry Big's World Famous Band - Live @ WAYO (4/20/2025)",
+          "id": "mA5wFW0qa50"
+        },
+        {
+          "title": "Overhand Sam - Live @ WAYO (4/13/2025)",
+          "id": "M46CaXZkxdc"
+        },
+        {
+          "title": "Chaz and the Dazzlers - Live @ WAYO (3/23/2025)",
+          "id": "a5GnUrdp1QU"
+        },
+        {
+          "title": "Faith to Fear - Live @ WAYO (3/9/2025)",
+          "id": "JwetcckFy7s"
+        },
+        {
+          "title": "Goat Farm - Live @ WAYO (3/2/2025)",
+          "id": "yoeD28MSUSc"
+        },
+        {
+          "title": "The Living Room - Live @ WAYO (2/23/2025)",
+          "id": "qIDfhksAmPU"
+        },
+        {
+          "title": "SoulHammer - Live @ WAYO (2/16/2025)",
+          "id": "Lh4-ryfSPyw"
+        },
+        {
+          "title": "Mt. Goose - Live @ WAYO (2/2/2025)",
+          "id": "VEm5UeL9thQ"
+        },
+        {
+          "title": "Comfort Object - Live @ WAYO (1/12/2025)",
+          "id": "XRtzT-d2e0o"
+        },
+        {
+          "title": "Annie Wells Trio - Live @ WAYO (11/24/2024)",
+          "id": "tmhU-p0vX2I"
+        },
+        {
+          "title": "The Good Highs - Live @ WAYO (11/11/2024)",
+          "id": "COV22A6ALD4"
+        },
+        {
+          "title": "Pluck - Live @ WAYO (11/03/2024)",
+          "id": "npVdtA-zIMg"
+        },
+        {
+          "title": "Mice Advice - Live @ WAYO (10/27/2024)",
+          "id": "1JOXpjjViQ4"
+        },
+        {
+          "title": "Bellwether Breaks - Live @ WAYO (10/20/2024)",
+          "id": "CKUuQpDVTRk"
+        },
+        {
+          "title": "Frying Pan - Live @ WAYO (9/22/2024)",
+          "id": "RWI11-7X9TU"
+        },
+        {
+          "title": "Shades Of Grey - Live @ WAYO (9/1/24)",
+          "id": "_39YgY2FZB0"
+        },
+        {
+          "title": "Fourth Dominion - Live @ WAYO (9/8/2024)",
+          "id": "meNLD8-Zcm0"
+        },
+        {
+          "title": "Ann Mitchell Trio - Live @ WAYO (9/1/24)",
+          "id": "V1GDFB7PFaQ"
+        },
+        {
+          "title": "Comfy - Live @ WAYO (8/18/24)",
+          "id": "d2RJMcs7zrQ"
+        },
+        {
+          "title": "Sweet Degenerates - Live @ WAYO (7/14/24)",
+          "id": "WhBF9diBPPo"
+        },
+        {
+          "title": "georgie - Live @ WAYO (7/7/24)",
+          "id": "E_lGoh3vCvk"
+        },
+        {
+          "title": "Bad Bloom - Live @ WAYO (6/23/24)",
+          "id": "_kB976JXG4c"
+        },
+        {
+          "title": "Big Nobody - Live @ WAYO (6/9/24)",
+          "id": "Xmr3aggMIYk"
+        },
+        {
+          "title": "Black Lion & Heat Wav - Live @ WAYO (5/26/24)",
+          "id": "EOcv8AA-qck"
+        }
+      ],
+      "artwork": "/media/thumb/640/shows/live-wayo/IMG20241020145912_1_.jpg"
+    },
+    {
+      "id": "live-585",
+      "title": "Live From the 585",
+      "kind": "Music",
+      "time": "Fri 8:00pm-10:00pm",
+      "hosts": "Gnyce",
+      "description": "Music Show"
+    },
+    {
+      "id": "long-period-transients",
+      "title": "Long-Period Transients",
+      "kind": "Music",
+      "time": "Sat 12:00am-2:00am",
+      "hosts": "Alan Herrick",
+      "description": "Long Period Transients is a deep-listening excursion through all aspects of experimental music and soundart. Drift between elusive sonic textures and revealing conversations with boundary-pushing artists and sonic explorers in a slow-motion collision of sound and space that rewards patience and redefines listening.\n\nFollow on Instagram: https://www.instagram.com/lptradio/\n\nFollow on Facebook: https://www.facebook.com/lptradio",
+      "artwork": "/media/thumb/640/shows/long-period-transients/ChatGPT_Image_May_1__2026__01_30_24_PM_0.png"
+    },
+    {
+      "id": "maybe-im-wrong",
+      "title": "Maybe I'm Wrong",
+      "kind": "Music",
+      "time": "Tue 5:00pm-6:00pm",
+      "hosts": "Ian Downey",
+      "description": "It's hard to believe that, as of November 11, 2020, this show will have been on the air for 5 years!  It's gone through a lot of changes in that time.\n\nI'm Ian Downey, and I was one of the first people on WAYO.  As a matter of fact, years before WAYO started, the founder of WAYO, Mike Yates, had a show immediately after mine on the local college radio station, WITR.  Kate Stathis (host of \"Keep Dreaming/Wake Up\", Kameron Ackerman (\"[Kryptic Pop…",
+      "artwork": "/media/thumb/640/shows/maybe-im-wrong/maybeImwrong.png"
+    },
+    {
+      "id": "midwest-music-movements",
+      "title": "Midwest Music Movements",
+      "kind": "Music",
+      "time": "Wed 8:00pm-9:00pm",
+      "hosts": "Reggie McCann",
+      "description": "A musical love letter to the heartland hosted by a Michiana native. For the Hoosiers, Hawkeyes, Sconnies, and Buckeyes who now call Rochester home. Explore the genres, musicians, and local bands making waves from the flyover states.",
+      "artwork": "/media/thumb/640/shows/midwest-music-movements/chicago_skyline.JPG"
+    },
+    {
+      "id": "mixed-messages-radio",
+      "title": "Mixed Messages Radio",
+      "kind": "Music",
+      "time": "Sat 1:00pm-2:00pm",
+      "hosts": "JJ",
+      "description": "Where clarity is optional, but vibes are guaranteed.\n\nJoin your hosts JJ & Joey Polish as they unravel the chaos of culture, music, and whatever else crosses their minds. Expect sharp wit, wild tangents, and the kind of chemistry you can’t fake. From hot takes to deep dives (and the occasional complete derailment), no topic is safe—but every show is a ride.\n\nIt's messy, it's magical, it's Mixed Messages Radio. Tune in and try to keep up.",
+      "artwork": "/media/thumb/640/shows/mixed-messages-radio/IMG_1404.JPG"
+    },
+    {
+      "id": "morning-loops",
+      "title": "Morning Loops",
+      "kind": "Music",
+      "time": "Sun 10:00am-11:00am",
+      "hosts": "nico37",
+      "description": "Morning Loops Wake Up and Make Something. Morning Loops is a half awake sleepwalk through found sound audio collage, whimsical playlists and other discoveries that can be heard.",
+      "artwork": "/media/thumb/640/shows/morning-loops/lloyd_cassette_deck.JPG"
+    },
+    {
+      "id": "mouth-sounds",
+      "title": "Mouth Sounds",
+      "kind": "Music",
+      "time": "Fri 2:00pm-3:00pm",
+      "hosts": "Tate Shaw",
+      "description": ""
+    },
+    {
+      "id": "moveable-feast",
+      "title": "Moveable Feast",
+      "kind": "Music",
+      "time": "Wed 11:00am-12:00pm",
+      "hosts": "Paul Brandwein",
+      "description": "I play many different genres of music from all over the world and throughout the history of recorded music. You will hear a lot of a cappella and polyphonic vocals and a fair amount of polyrhythmic percussion.",
+      "artwork": "/media/thumb/640/shows/moveable-feast/1795531250-c1a39a-OneManBand_6in_Crop.jpg"
+    },
+    {
+      "id": "music-my-girlfriend",
+      "title": "Music Is My Girlfriend",
+      "kind": "Music",
+      "time": "Fri 3:00pm-4:00pm",
+      "hosts": "Leslie Rae",
+      "description": "Lesbian, mixed kid and practical astrologer, shares insights and plays an eclectic blend of new music with a sprinkle of stardust. Centering femme, queer, and BIPOC voices, vibes vary with the phases of the moon.\n\nJoin me on Fridays from 3-4 for:\n\nWeekend astrology forecasts\n\nKiller, new tunes from local to global artists\n\nPop. Punk, Rock, Indie, Jazz, World, Electronic genres",
+      "artwork": "/media/thumb/640/shows/music-my-girlfriend/Large_MIMG_graphic.jpg"
+    },
+    {
+      "id": "nerdio",
+      "title": "Nerdio",
+      "kind": "Music",
+      "time": "Sat 3:00pm-4:00pm",
+      "hosts": "Gayathri Murthy",
+      "description": "We talk about our story of science and play music.\n\nOur guests are folks from all corners of academia and our own community who tell us their story and play the music that keeps them going.\n\nTune in for the nerd talk, stay for the music or tune for the music and stay for the science. Whichever works for you!"
+    },
+    {
+      "id": "night-sounds",
+      "title": "Night Sounds",
+      "kind": "Music",
+      "time": "Mon 12:00am-1:00am",
+      "hosts": "Michael Andrews, Emmalouise Franchi",
+      "description": "Join Dj Emmaloutronic and Michael Andrews on a trip through the strange and unusual sounds of things that go bump in the night.",
+      "artwork": "/media/thumb/640/shows/night-sounds/IMG_3409.jpeg"
+    },
+    {
+      "id": "no-bones",
+      "title": "no bones",
+      "kind": "Music",
+      "time": "Thu 11:00pm-12:00am",
+      "hosts": "terry bone",
+      "description": "Dance music with terry bone",
+      "artwork": "/media/thumb/640/shows/no-bones/Untitled.jpg"
+    },
+    {
+      "id": "nossworld-5ive-7even-radio",
+      "title": "Nossworld / 5ive-7even Radio",
+      "kind": "Music",
+      "time": "Sun 6:00pm-7:00pm",
+      "hosts": "Nosym Tillmon",
+      "description": "Nossworld / 5ive-7even Radio show description goes here!"
+    },
+    {
+      "id": "numbers",
+      "title": "Numbers",
+      "kind": "Music",
+      "time": "Fri 12:00pm-2:00pm",
+      "hosts": "Joe Tunis",
+      "description": "Thank you so much for donating to WAYO this year. We exceeded our goal of $30k! And that ensures another year of this amazing organization and another year of great, weird, and interesting music, talk, and sound art.\n\nBelow is the Limited Edition Numbers shirt for the 2027 Fundraiser!\n\nAll music show featuring psych, krautrock, free-noise, free-jazz/improv, experimental, and all things weirdo. New and old, themed…",
+      "artwork": "/media/thumb/640/shows/numbers/Numbers-logo_0.jpg"
+    },
+    {
+      "id": "obsolete-transmissions",
+      "title": "Obsolete Transmissions",
+      "kind": "Music",
+      "time": "Sat 6:00pm-7:00pm",
+      "hosts": "Justin Schmidt",
+      "description": "Early synth, industrial, and electronic music from the 1970s and 1980s.",
+      "artwork": "/media/thumb/640/shows/obsolete-transmissions/OBSOLETE_BANNER2.jpg"
+    },
+    {
+      "id": "other-aspects",
+      "title": "Other Aspects",
+      "kind": "Music",
+      "time": "Sun 12:00am-1:00am",
+      "hosts": "Peter Badore",
+      "description": "Mainly focusing the avant-garde and adventurous styles: Modern classical, free jazz, minimalist and electronic experimental styles. All uploads originate from live broadcasts.",
+      "artwork": "/media/thumb/640/shows/other-aspects/61Ygy0M9AVL._SL1200___01.jpg"
+    },
+    {
+      "id": "our-week-review",
+      "title": "Our Week In Review",
+      "kind": "Music",
+      "time": "Wed 3:00pm-4:00pm",
+      "hosts": "Taylor Lofton",
+      "description": "Sandford “Sandy” Farkus and Taylor Lofton have been radio aficionados for the past ten years, hopping in and out of relevancy with their downright edgy commentary on life, liberty, and the pursuit of happiness. “Our Week in Review” is the latest and greatest brain child to explode from these brilliants minds.\n\n“These certainly are the ‘Howard Sterns’of WAYO. I’m always an inch away from pulling the plug AND THAT’S when Sandy and Taylor pull ME IN!”\n\n- Glenn Sharp (President of WAYO)\n\n“Sandy…"
+    },
+    {
+      "id": "out-archives",
+      "title": "Out of the Archives",
+      "kind": "Music",
+      "time": "Thu 3:00pm-4:00pm",
+      "hosts": "Lynn Sampsell",
+      "description": ""
+    },
+    {
+      "id": "patchworks",
+      "title": "Patchworks",
+      "kind": "Music",
+      "time": "Wed 6:00pm-7:00pm",
+      "hosts": "Landon Morrison",
+      "description": "Bleeps, bloops, and blurbs. Tune in weekly for an eclectic playlist exploring the strange sounds of synthesizers in electronic music. Each episode showcases a variety of styles for “patching” these musical machines, mixing music with bits of historical and cultural context to pique the listener’s curiosity.\n\nGenres: electronic music, experimental, avant-garde"
+    },
+    {
+      "id": "phat",
+      "title": "PHAT!",
+      "kind": "Music",
+      "time": "Thu 10:00pm-11:00pm",
+      "hosts": "wondermuff",
+      "description": "Phat sapphic electronic music from underground/net/DIY labels worldwide, from club and rave energy to liquid rhythms, on wax and digital, plus interviews with labels and community hosts here and abroad.",
+      "artwork": "/media/thumb/640/shows/phat/main__2_.png"
+    },
+    {
+      "id": "popular-music-unpopular-people",
+      "title": "Popular Music for Unpopular People",
+      "kind": "Music",
+      "time": "Sat 11:00am-1:00pm",
+      "hosts": "Eric Evans, Kathy Sochia",
+      "description": "We are a 2 hour show on Saturdays from 11:00am to 1:00pm. We try to cram as much music in as possible with minimal talk. We play a variety of music from many genres and time periods with the occasional theme-based show thrown in. www.facebook.com/PMfUP",
+      "artwork": "/media/thumb/640/shows/popular-music-unpopular-people/PMfUP_poster_-_minus_tagline_1__0.jpg"
+    },
+    {
+      "id": "psychedelicatessen",
+      "title": "Psychedelicatessen",
+      "kind": "Music",
+      "time": "Wed 7:00pm-8:00pm",
+      "hosts": "Grandmaster Fuzz, Dennis Mariano, Charlie Appell",
+      "description": "The Psychedelicatessen focuses on psychedelic and psychedelic influenced music from the last six decades. There are three rotating hosts. Each show has its own theme designed to tweak your brain in different creative dimensions. Functioning synapses are optional.",
+      "artwork": "/media/thumb/640/shows/psychedelicatessen/logo_0.jpg"
+    },
+    {
+      "id": "punching-out",
+      "title": "Punching Out",
+      "kind": "Talk",
+      "time": "Wed 12:00pm-1:00pm",
+      "hosts": "Alfred Vitale, Ryan Brister",
+      "description": "Punching Out is a show that aims to discuss the problems people face at work through an economic lens. We hope to provide some insight as to why so many people are upset with their jobs and careers. If you have an experience or story to share, we'd love to hear it! Please e-mail us at PunchingOutWAYO@gmail.com",
+      "artwork": "/media/thumb/640/shows/punching-out/PodcastArt1wayo.png"
+    },
+    {
+      "id": "radio-free-albemuth",
+      "title": "Radio Free Albemuth",
+      "kind": "Music",
+      "time": "Wed 12:00am-2:00am",
+      "hosts": "Larry Patti",
+      "description": "Anything from rnr to the outer limits...\n\nNamed after a book by Philip K. Dick.  Music for a dystopian future..."
+    },
+    {
+      "id": "reggae-yard",
+      "title": "Reggae Yard",
+      "kind": "Music",
+      "time": "Fri 9:00am-11:00am",
+      "hosts": "Mr. Bill",
+      "description": "Airing In Memory of Mr Bill.\n\nThe music of the Carribean in all its forms including Reggae, Calypso, and more. click on the link for all my shows https://www.mixcloud.com/MrBill22/",
+      "artwork": "/media/thumb/640/shows/reggae-yard/IMG_0010.JPG"
+    },
+    {
+      "id": "roc-soup",
+      "title": "ROC Soup",
+      "kind": "Talk",
+      "time": "Sat 10:00am-11:00am",
+      "hosts": "Aprille Roelle",
+      "description": "Storytelling sharing events in the lives of 'everyday' Rochesterians as well as the city's legends, folklore, and history. Stories bring us closer together. They connect us to people we may have never otherwise met. They can make us stronger as a community. And everyone has stories they can throw in the pot! Get to know your neighbors, the history of our city, and some pretty cool stories with ROC Soup.",
+      "artwork": "/media/thumb/640/shows/roc-soup/ROCSoup_logopic_small_0.jpg"
+    },
+    {
+      "id": "rock-roll-lounge",
+      "title": "Rock & Roll Lounge",
+      "kind": "Music",
+      "time": "Tue 10:00pm-11:00pm",
+      "hosts": "el destructo, dada",
+      "description": "All-vinyl music hour selected fresh each week from the collections of DJ El Destructo & DJ Dada. Loosely orbiting the planet of rock & roll from all decades and locales, primitive or polished, underground or overgrown, crackles, pops, scratches and all.",
+      "artwork": "/media/thumb/640/shows/rock-roll-lounge/Picsart_24-06-04_13-05-49-668.jpg"
+    },
+    {
+      "id": "sharkey-spices-top-pops",
+      "title": "Sharkey Spice's Top of the Pops",
+      "kind": "Music",
+      "time": "Sat 2:00pm-3:00pm",
+      "hosts": "Sharkey Spice",
+      "description": "Sharkey Spice's Top of the Pops is a weekly indie focused pop and alternative music show curated by local pastel witch and pretentious Rochester party girl Erin Laura. Sharkey is a reference to Laurie Anderson's song \"Sharkey's Day\" and Spice is a reference to the Spice Girls. Top of the Pops combines the highbrow and lowbrow, the mainstream and the obscure to make only the hippest and most fashion-forward music according to one girl's entirely subjective opinion.\n\nErin will also discuss…",
+      "artwork": "/media/thumb/640/shows/sharkey-spices-top-pops/sharkey-spice.jpg"
+    },
+    {
+      "id": "sick-sad-world",
+      "title": "Sick, Sad World",
+      "kind": "Music",
+      "time": "Tue 6:00pm-7:00pm",
+      "hosts": "Jaida Ramachandran",
+      "description": "Sick Sad World is a whimsical, themed radio show that transforms personal moments into immersive sonic stories. Each episode blends music, memory, and mood, drifting between nostalgia, chaos, and discovery. It’s a thoughtful, slightly strange soundtrack to the beautiful mess of everyday experience",
+      "artwork": "/media/thumb/640/shows/sick-sad-world/IMG_1219.JPG"
+    },
+    {
+      "id": "soft-focus",
+      "title": "Soft Focus",
+      "kind": "Music",
+      "time": "Sun 4:00pm-5:00pm",
+      "hosts": "Bella O'Brien",
+      "description": ""
+    },
+    {
+      "id": "something-wild",
+      "title": "Something Wild",
+      "kind": "Music",
+      "time": "Wed 10:00am-11:00am",
+      "hosts": "Ryan RIsch",
+      "description": "Songs from the now, and conversations with people making them. I'm trying to show you things you've never heard before."
+    },
+    {
+      "id": "sound-test",
+      "title": "Sound Test",
+      "kind": "Music",
+      "time": "Fri 10:00pm-11:00pm",
+      "hosts": "Samuel Fuentes",
+      "description": "SOUND TEST on 104.3 WAYO-FM brings out the finest from Video Game Music, Chiptunes, and the Demoscene. Tune in live every Friday from 10:00PM-11:00PM EST!\n\nIf you're reading this in 2019, I'm still on the radio, I just need to GET A GRIP on archiving!!",
+      "artwork": "/media/thumb/640/shows/sound-test/Sound_Test.png"
+    },
+    {
+      "id": "stolen-artists",
+      "title": "Stolen Artists",
+      "kind": "Music",
+      "time": "Sun 9:00pm-10:00pm",
+      "hosts": "Pat Muldowney",
+      "description": "Rock music and more along with interviews with and performances by local bands."
+    },
+    {
+      "id": "strange-frequencies",
+      "title": "Strange Frequencies",
+      "kind": "Radio Drama",
+      "time": "Wed 9:00am-10:00am",
+      "hosts": "Jess B",
+      "description": ""
+    },
+    {
+      "id": "45-club",
+      "title": "The 45 Club",
+      "kind": "Music",
+      "time": "Sat 4:00pm-5:00pm",
+      "hosts": "Amy Azzolina",
+      "description": "The 45 Club is a weekly deep dive into the forgotten 45 RPM singles of the 1960s. Featuring soul, R&B, girl groups, gritty pop, primitive rock and early garage, recorded between 1960-1969."
+    },
+    {
+      "id": "almanac",
+      "title": "The Almanac",
+      "kind": "Music",
+      "time": "Tue 12:00pm-1:00pm",
+      "hosts": "Alma Haddock",
+      "description": "The Almanac show description goes here"
+    },
+    {
+      "id": "art-phonography",
+      "title": "The Art of Phonography",
+      "kind": "Music",
+      "time": "Mon 11:00pm-12:00am",
+      "hosts": "Analog Al",
+      "description": "A multi-genre set of music built to offer a complete, late night experience."
+    },
+    {
+      "id": "big-score",
+      "title": "The Big Score",
+      "kind": "Music",
+      "time": "Mon 5:00pm-6:00pm",
+      "hosts": "Grant Gallagher",
+      "description": "Every Monday from 5pm to 6pm, we're going to the movies. For the music.\n\nTune in for film scores, soundtracks, and needle drops, from Hollywood classics to cult cinema and international favorites. You might just discover your new favorite song and movie in one go.\n\nAlong the way, we'll explore film history, the stories behind the music, and the composers and artists who brought it to life.\n\nHave a favorite piece of movie music? Text us during the show at 585-203-WAYO (9296)."
+    },
+    {
+      "id": "fix",
+      "title": "The Fix",
+      "kind": "Music",
+      "time": "Fri 4:00pm-5:00pm",
+      "hosts": "Vicke Vyto, Ben Shelton",
+      "description": "The Fix is a music/talk show focusing on pop culture, the influence of technology on media (especially inside Hollywood) and a celebration of the golden age of nerdcore hip-hop."
+    },
+    {
+      "id": "isle-st-mattress",
+      "title": "The Isle of St. Mattress",
+      "kind": "Music",
+      "time": "Sun 6:00am-8:00am",
+      "hosts": "Rick Petrie",
+      "description": "Our daft but dedicated dj broadcasts a weekly remote from an island in the middle of some ocean. If you miss the show, you're already there.",
+      "artwork": "/media/thumb/640/shows/isle-st-mattress/oceanwavessunset-wallpapers-desktop-background_1_.jpg"
+    },
+    {
+      "id": "joe-frank-hour",
+      "title": "The Joe Frank Hour",
+      "kind": "Music",
+      "time": "Fri 1:00am-2:00am",
+      "hosts": "Michael Reiss",
+      "description": "For 40 years, Joe Frank created a body of radio dramas that helped redefine the medium, and paved the way for some of the most talented independent radio storytellers working today.\n\nJoe Frank’s unique mix of autobiographical monologues, stories, interviews, and candid conversations, often woven together with trance-like music, engage listeners in a philosophical exploration, an intimate confession, an absurd comedy, a dark tragedy; all of which Frank takes to the farthest edge while bringing…",
+      "artwork": "/media/thumb/640/shows/joe-frank-hour/1797612495-dd4c93-IMG_4433.jpeg"
+    },
+    {
+      "id": "list",
+      "title": "The List",
+      "kind": "Music",
+      "time": "Wed 5:00pm-6:00pm",
+      "hosts": "David Weitz",
+      "description": "The List is music-filled romp spanning eras and genres, joining songs and/or artists that have one thing in common. What is that one thing? Therein lies the mystery and the fun - and the reason to tune in!  Each week the commonality changes; when we hit a new week, we'll uncover a new theme and a new List!",
+      "artwork": "/media/thumb/640/shows/list/list.png"
+    },
+    {
+      "id": "observatory",
+      "title": "The Observatory",
+      "kind": "Music",
+      "time": "Sun 12:00pm-1:00pm",
+      "hosts": "Alexander Francis, Sparrow Potter",
+      "description": "Hosts Sparrow and Alexander study planets & realms from science-fiction & fantasy to bring you hand-selected Earth playlists based on those vibes.\n\nWant to tell us where to explore next, or want to share memories of a place we've observed? Fill out this form: https://forms.zohopublic.com/sparrowpottertuta1/form/test/formperma/t6_B...",
+      "artwork": "/media/thumb/640/shows/observatory/observatory.jpg"
+    },
+    {
+      "id": "rainbow-roc-show",
+      "title": "The Rainbow ROC Show",
+      "kind": "Music",
+      "time": "Mon 1:00pm-3:00pm",
+      "hosts": "Brian Hurlburt, Michael Lill",
+      "description": "Rainbow ROC: Rochester’s Premier LGBTQ+ Radio Experience\n\nCelebrating 10 Years on the Airwaves — Amplifying Queer Voices, Music, and Culture Across Greater Rochester\n\nMain Hosts\n\nBrian Hurlburt & Michael Lill\n\nCo-Hosts\n\nChristopher Hennelly, Kat Sweeney, Greg Cooper\n\nAbout the Show:\n\nRainbow ROC is a music and talk show for the LGBTQ+ community and our allies right here in Rochester, NY! Hosted by Brian Hurlburt and co-host/producer Michael Lill, Rainbow ROC is Rochester’s longest-running…",
+      "artwork": "/media/thumb/640/shows/rainbow-roc-show/rainbow_guitar.jpg"
+    },
+    {
+      "id": "shape-outer-space",
+      "title": "The Shape of Outer Space",
+      "kind": "Talk",
+      "time": "Tue 7:00pm-8:00pm",
+      "hosts": "Paul Cuminale",
+      "description": "Paul Cuminale and a rotating panel of guests explore the wonders and mysteries of space. Inspired by the style of Paul’s mentor, Sticky Dicky Dolan, the panel dives into pulsars, black holes, exoplanets, and the search for life beyond Earth. Whether you’re a casual stargazer or a hardcore space nerd, this show brings the universe just a little closer."
+    },
+    {
+      "id": "soul-monologue",
+      "title": "The Soul Monologue",
+      "kind": "Music",
+      "time": "Sat 6:00am-8:00am",
+      "hosts": "Jermaine Jackson",
+      "description": "Pop, r&b, and more all commandeered to touch one's soul. An introspective into various aspects of music designed to touch one's soul"
+    },
+    {
+      "id": "sound-tomorrow",
+      "title": "The Sound of Tomorrow",
+      "kind": "Talk",
+      "time": "Wed 4:00pm-5:00pm",
+      "hosts": "Heather Zajkowski",
+      "description": "Rochester, NY's Sound of Tomorrow is the most fun you can have in orbit. Join Heather, Ross, and all of their radio friends for a journey into the future of comedy, current events, music, movies, comics, and other stuff we love.",
+      "artwork": "/media/thumb/640/shows/sound-tomorrow/HTB_sticker_art.jpg"
+    },
+    {
+      "id": "soundboard-feed",
+      "title": "The Soundboard Feed",
+      "kind": "Music",
+      "time": "Thu 9:00am-10:00am",
+      "hosts": "Lou Neumann",
+      "description": "The Soundboard Feed with Lou Neumann.\n\nNo overdubs. Just raw live recordings. Straight to tape. All eras, all genres. Plug into the Soundboard Feed because live music is just better.",
+      "artwork": "/media/thumb/640/shows/soundboard-feed/Show_Logo.png"
+    },
+    {
+      "id": "third-place",
+      "title": "The Third Place",
+      "kind": "Music",
+      "time": "Tue 11:00am-12:00pm",
+      "hosts": "Jsaree Jennings",
+      "description": "The Third Place is a weekly variety talk show about the things that bring people together outside of work and everyday responsibilities. The show explores sports, entertainment, pop culture, music, gaming, and life in Rochester. Each episode focuses on one question or theme; from why sports losses feel personal to the popularity of anime. Listener participation is encouraged!"
+    },
+    {
+      "id": "wayback-machine",
+      "title": "The Wayback Machine",
+      "kind": "Talk",
+      "time": "Thu 1:00pm-2:00pm",
+      "hosts": "Justin Grossman",
+      "description": ""
+    },
+    {
+      "id": "witching-hour",
+      "title": "The Witching Hour",
+      "kind": "Music",
+      "time": "Fri 11:00pm-12:00am",
+      "hosts": "Tom Quinn",
+      "description": "Dark. Weird. Spooky. Rock n' Roll Radio. Every Friday night from 11-midnight, join Mr. Hyde and Gloomy Gus for THE WITCHING HOUR, a show which celebrates a diverse range of music, culture, and all things occult and esoteric. Follow us on Facebook: www.facebook.com/witchinghourrocknroll and Twitter: www.twitter.com/WitchingHourFM Mixcloud (past shows)…",
+      "artwork": "/media/thumb/640/shows/witching-hour/The_Witching_Hour_Tarot_800.png"
+    },
+    {
+      "id": "turn-tables",
+      "title": "Turn the Tables",
+      "kind": "Music",
+      "time": "Sun 7:00pm-8:00pm",
+      "hosts": "M-Lo",
+      "description": "Hello Music Lovers! Join me, DJ M-Lo, as I share my passion for all music with you, my valuable listeners. You'll hear me bring a huge amount of variety to your ears. No genre left behind. I'll span decades and spin great tunes from around the globe, along with interesting commentary on the music you'll hear. You may even learn a thing or two. My goal as a DJ is to prove that music connects people . . . so get connected when I Turn the Tables.",
+      "artwork": "/media/thumb/640/shows/turn-tables/DABEDE1C-5B38-4C78-9CC7-A80BD883443B_1_201_a.jpeg"
+    },
+    {
+      "id": "uncomfortable-communications",
+      "title": "Uncomfortable Communications",
+      "kind": "Music",
+      "time": "Wed 10:00pm-12:00am",
+      "hosts": "John Schoen",
+      "description": "Here is your Brainticket, good for one round trip to your inner sun, that place where the world is yet unformed. Listen as the hallucinations of reality rise out of the grooves. It's a strong trip. If you can handle it, GET ON!!!",
+      "artwork": "/media/thumb/640/shows/uncomfortable-communications/Screenshot_20251028-091438.png"
+    },
+    {
+      "id": "roof",
+      "title": "Up on the Roof",
+      "kind": "Music",
+      "time": "Sun 3:00pm-4:00pm",
+      "hosts": "Kyle Brown",
+      "description": ""
+    },
+    {
+      "id": "warrior-sounds",
+      "title": "Warrior Sounds",
+      "kind": "Music",
+      "time": "Sat 9:00pm-11:00pm",
+      "hosts": "Alex Comardo",
+      "description": "Reggae music new release and from the archives",
+      "artwork": "/media/thumb/640/shows/warrior-sounds/alex11111.jpg"
+    },
+    {
+      "id": "wayo-play",
+      "title": "WAYO Play",
+      "kind": "Talk",
+      "time": "Sun 10:00am-11:00am",
+      "hosts": "Ray Ray Mitrano",
+      "description": "An all ages hour of creative activities involving storytelling, interviews and collaboratively themed projects. Hosted by Ray Ray Mitrano. Sundays 10-11am EST monthly or more! Email wayoplay@wayofm.org with drawings made while listening or any other ideas.",
+      "artwork": "/media/thumb/640/shows/wayo-play/WAYO_Play_Scanner_Collage_0.jpg"
+    }
+  ]
+}

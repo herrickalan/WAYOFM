@@ -15,6 +15,7 @@ import { Icon, Wordmark, type IconName } from './components/ui';
 import PageViewer from './components/PageViewer';
 import LoadingScreen from './components/LoadingScreen';
 import ListenScreen from './screens/ListenScreen';
+import GuideScreen from './screens/GuideScreen';
 import ExploreScreen from './screens/ExploreScreen';
 import ArchivesScreen from './screens/ArchivesScreen';
 import CommunityScreen from './screens/CommunityScreen';
@@ -31,19 +32,21 @@ const tabs: { id: Tab; title: string; icon: IconName }[] = [
 
 function StationApp() {
   const [tab, setTab] = useState<Tab>('listen');
+  const [showId, setShowId] = useState<string | null>(null);
+  const [guide, setGuide] = useState<StationPage | null>(null);
   const [page, setPage] = useState<StationPage | null>(null);
   const [message, setMessage] = useState<string | null>(null);
   const [visitedArchives, setVisitedArchives] = useState(false);
-  const scroll = useRef<ScrollView>(null);
+  const scroll = useRef<React.ComponentRef<typeof ScrollView>>(null);
   const radio = useLiveRadio();
   const [fontsLoaded, fontError] = useFonts(Feather.font);
 
   useEffect(() => { if (fontsLoaded || fontError) void SplashScreen.hideAsync(); }, [fontsLoaded, fontError]);
   useEffect(() => {
-    if (!page) return;
-    const listener = BackHandler.addEventListener('hardwareBackPress', () => { setPage(null); return true; });
+    if (!page && !guide) return;
+    const listener = BackHandler.addEventListener('hardwareBackPress', () => { if (page) setPage(null); else if (showId) setShowId(null); else setGuide(null); return true; });
     return () => listener.remove();
-  }, [page]);
+  }, [page, guide, showId]);
   const external = (url: string) => {
     if (isStationWebsiteUrl(url)) {
       openPage({ title: url === LINKS.volunteer ? 'Volunteer' : url === LINKS.subscribe ? 'Subscribe' : 'WAYO website', url });
@@ -58,12 +61,18 @@ function StationApp() {
   };
   const changeTab = (next: Tab) => {
     setPage(null);
+    setShowId(null);
+    setGuide(null);
     setTab(next);
     if (next === 'archives') setVisitedArchives(true);
     scroll.current?.scrollTo({ y: 0, animated: false });
   };
+  const navigate = (next: StationPage) => {
+    if ([LINKS.schedule, LINKS.shows, LINKS.live].includes(next.url)) setGuide(next);
+    else openPage(next);
+  };
   const toggleLive = () => {
-    if (page && !radio.playing && !radio.busy) changeTab('listen');
+    if ((page || guide) && !radio.playing && !radio.busy) changeTab('listen');
     void radio.toggle();
   };
 
@@ -76,10 +85,13 @@ function StationApp() {
         <Pressable accessibilityRole="button" accessibilityLabel="WAYO home" onPress={() => changeTab('listen')}><Wordmark /><Text style={s.headerTag}>COMMUNITY POWERED RADIO</Text></Pressable>
         <Pressable accessibilityRole="button" accessibilityLabel="Donate" onPress={() => external(LINKS.donate)} style={s.donate}><Icon name="heart" size={14} /><Text style={s.donateLabel}>Support</Text></Pressable>
       </View>
-      {page && <PageViewer key={page.url} page={page} backLabel={tabs.find(item => item.id === tab)!.title} onClose={() => setPage(null)} onHome={() => changeTab('listen')} onOpenPage={openPage} onError={setMessage} />}
-      <ScrollView ref={scroll} style={[s.scroll, page && { display: 'none' }]} contentContainerStyle={s.content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
-        {tab === 'listen' && <ListenScreen radio={radio} openPage={openPage} goArchives={() => changeTab('archives')} external={external} />}
-        {tab === 'explore' && <ExploreScreen openPage={openPage} />}
+      {guide && <View style={{ flex: 1, display: page ? 'none' : 'flex' }}>
+        <GuideScreen showId={showId} selectShow={setShowId} page={guide} back={tabs.find(item => item.id === tab)!.title} close={() => setGuide(null)} open={openPage} />
+      </View>}
+      {page && <PageViewer key={page.url} page={page} backLabel={showId ? 'Show' : guide?.title ?? tabs.find(item => item.id === tab)!.title} onClose={() => setPage(null)} onHome={() => changeTab('listen')} onOpenPage={openPage} onError={setMessage} />}
+      <ScrollView ref={scroll} style={[s.scroll, (page || guide) && { display: 'none' }]} contentContainerStyle={s.content} showsVerticalScrollIndicator={false} keyboardShouldPersistTaps="handled">
+        {tab === 'listen' && <ListenScreen radio={radio} openPage={navigate} goArchives={() => changeTab('archives')} external={external} />}
+        {tab === 'explore' && <ExploreScreen openPage={navigate} />}
         {visitedArchives && <View style={{ display: tab === 'archives' ? 'flex' : 'none' }}><ArchivesScreen openPage={openPage} /></View>}
         {tab === 'community' && <CommunityScreen external={external} openPage={openPage} />}
       </ScrollView>

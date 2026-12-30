@@ -1,0 +1,716 @@
+{
+  "version": "2026-12-29T04:49:52.808Z",
+  "week": "Dec 27 - Jan 02, 2027",
+  "days": [
+    [
+      {
+        "id": "isle-st-mattress",
+        "title": "The Isle of St. Mattress",
+        "start": 0,
+        "end": 120
+      },
+      {
+        "id": "are-friends-electric",
+        "title": "Are Friends Electric?",
+        "start": 120,
+        "end": 240
+      },
+      {
+        "id": "morning-loops",
+        "title": "Morning Loops",
+        "start": 240,
+        "end": 300
+      },
+      {
+        "id": "juxtaposed-soliloquies-elaborated",
+        "title": "Juxtaposed Soliloquies, Elaborated....",
+        "start": 300,
+        "end": 360
+      },
+      {
+        "id": "observatory",
+        "title": "The Observatory",
+        "start": 360,
+        "end": 420
+      },
+      {
+        "id": "exciting-sounds",
+        "title": "exciting sounds!",
+        "start": 420,
+        "end": 480
+      },
+      {
+        "id": "live-wayo",
+        "title": "Live @ WAYO!",
+        "start": 480,
+        "end": 540
+      },
+      {
+        "id": "roof",
+        "title": "Up on the Roof",
+        "start": 540,
+        "end": 600
+      },
+      {
+        "id": "soft-focus",
+        "title": "Soft Focus",
+        "start": 600,
+        "end": 660
+      },
+      {
+        "id": "500-gigabytes",
+        "title": "500 Gigabytes",
+        "start": 660,
+        "end": 720
+      },
+      {
+        "id": "nossworld-5ive-7even-radio",
+        "title": "Nossworld / 5ive-7even Radio",
+        "start": 720,
+        "end": 780
+      },
+      {
+        "id": "turn-tables",
+        "title": "Turn the Tables",
+        "start": 780,
+        "end": 840
+      },
+      {
+        "id": "audio-tourist",
+        "title": "Audio Tourist, The",
+        "start": 840,
+        "end": 900
+      },
+      {
+        "id": "stolen-artists",
+        "title": "Stolen Artists",
+        "start": 900,
+        "end": 960
+      },
+      {
+        "id": "electronic-angst",
+        "title": "Electronic Angst",
+        "start": 960,
+        "end": 1020
+      },
+      {
+        "id": "betwixt-tale-and-tell",
+        "title": "Betwixt Tale and Tell",
+        "start": 1020,
+        "end": 1080
+      },
+      {
+        "id": "night-sounds",
+        "title": "Night Sounds",
+        "start": 1080,
+        "end": 1140
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 1140,
+        "end": 1440
+      }
+    ],
+    [
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 0,
+        "end": 120
+      },
+      {
+        "id": "crush-hour",
+        "title": "CRUSH Hour",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "id": "book-club",
+        "title": "Book Club",
+        "start": 180,
+        "end": 240
+      },
+      {
+        "id": "cosmic-debris",
+        "title": "Cosmic Debris",
+        "start": 240,
+        "end": 300
+      },
+      {
+        "id": "extra-life-music",
+        "title": "Extra Life Music",
+        "start": 300,
+        "end": 360
+      },
+      {
+        "id": "deep-end",
+        "title": "In The Deep End",
+        "start": 360,
+        "end": 420
+      },
+      {
+        "id": "rainbow-roc-show",
+        "title": "The Rainbow ROC Show",
+        "start": 420,
+        "end": 540
+      },
+      {
+        "id": "acoustic-coffeehouse",
+        "title": "Acoustic Coffeehouse",
+        "start": 540,
+        "end": 600
+      },
+      {
+        "id": "hopefully-sing-along-variety-show",
+        "title": "Hopefully! A Sing-Along Variety Show",
+        "start": 600,
+        "end": 660
+      },
+      {
+        "id": "big-score",
+        "title": "The Big Score",
+        "start": 660,
+        "end": 720
+      },
+      {
+        "id": "darkest-hour",
+        "title": "Darkest Hour",
+        "start": 720,
+        "end": 780
+      },
+      {
+        "id": "junk-culture",
+        "title": "Junk Culture",
+        "start": 780,
+        "end": 900
+      },
+      {
+        "id": "fantastic-voyage",
+        "title": "Fantastic Voyage",
+        "start": 900,
+        "end": 960
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 960,
+        "end": 1020
+      },
+      {
+        "id": "art-phonography",
+        "title": "The Art of Phonography",
+        "start": 1020,
+        "end": 1080
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 1080,
+        "end": 1440
+      }
+    ],
+    [
+      {
+        "id": "keep-dreaming-wake",
+        "title": "Keep Dreaming | Wake Up",
+        "start": 0,
+        "end": 120
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "id": "ether-transmissions",
+        "title": "Ether Transmissions",
+        "start": 180,
+        "end": 240
+      },
+      {
+        "id": "beyond-door",
+        "title": "Beyond The Door",
+        "start": 240,
+        "end": 300
+      },
+      {
+        "id": "third-place",
+        "title": "The Third Place",
+        "start": 300,
+        "end": 360
+      },
+      {
+        "id": "almanac",
+        "title": "The Almanac",
+        "start": 360,
+        "end": 420
+      },
+      {
+        "id": "file-under-popular",
+        "title": "File Under Popular",
+        "start": 420,
+        "end": 540
+      },
+      {
+        "id": "decades",
+        "title": "Decades",
+        "start": 540,
+        "end": 660
+      },
+      {
+        "id": "maybe-im-wrong",
+        "title": "Maybe I'm Wrong",
+        "start": 660,
+        "end": 720
+      },
+      {
+        "id": "sick-sad-world",
+        "title": "Sick, Sad World",
+        "start": 720,
+        "end": 780
+      },
+      {
+        "id": "shape-outer-space",
+        "title": "The Shape of Outer Space",
+        "start": 780,
+        "end": 840
+      },
+      {
+        "id": "jump-blues",
+        "title": "Jump Blues",
+        "start": 840,
+        "end": 960
+      },
+      {
+        "id": "rock-roll-lounge",
+        "title": "Rock & Roll Lounge",
+        "start": 960,
+        "end": 1020
+      },
+      {
+        "id": "sound-affects",
+        "title": "(((Sound Affects)))",
+        "start": 1020,
+        "end": 1080
+      },
+      {
+        "id": "radio-free-albemuth",
+        "title": "Radio Free Albemuth",
+        "start": 1080,
+        "end": 1200
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 1200,
+        "end": 1440
+      }
+    ],
+    [
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 0,
+        "end": 120
+      },
+      {
+        "id": "groove-gardens",
+        "title": "Groove Gardens",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "id": "strange-frequencies",
+        "title": "Strange Frequencies",
+        "start": 180,
+        "end": 240
+      },
+      {
+        "id": "something-wild",
+        "title": "Something Wild",
+        "start": 240,
+        "end": 300
+      },
+      {
+        "id": "moveable-feast",
+        "title": "Moveable Feast",
+        "start": 300,
+        "end": 360
+      },
+      {
+        "id": "punching-out",
+        "title": "Punching Out",
+        "start": 360,
+        "end": 420
+      },
+      {
+        "id": "born-inside-belly",
+        "title": "Born Inside The Belly",
+        "start": 420,
+        "end": 480
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 480,
+        "end": 540
+      },
+      {
+        "id": "our-week-review",
+        "title": "Our Week In Review",
+        "start": 540,
+        "end": 600
+      },
+      {
+        "id": "sound-tomorrow",
+        "title": "The Sound of Tomorrow",
+        "start": 600,
+        "end": 660
+      },
+      {
+        "id": "list",
+        "title": "The List",
+        "start": 660,
+        "end": 720
+      },
+      {
+        "id": "patchworks",
+        "title": "Patchworks",
+        "start": 720,
+        "end": 780
+      },
+      {
+        "id": "psychedelicatessen",
+        "title": "Psychedelicatessen",
+        "start": 780,
+        "end": 840
+      },
+      {
+        "id": "midwest-music-movements",
+        "title": "Midwest Music Movements",
+        "start": 840,
+        "end": 900
+      },
+      {
+        "id": "fast-forward-rewind",
+        "title": "Fast Forward / Rewind",
+        "start": 900,
+        "end": 960
+      },
+      {
+        "id": "uncomfortable-communications",
+        "title": "Uncomfortable Communications",
+        "start": 960,
+        "end": 1080
+      },
+      {
+        "id": "introvert-extract",
+        "title": "Introvert Extract",
+        "start": 1080,
+        "end": 1200
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 1200,
+        "end": 1440
+      }
+    ],
+    [
+      {
+        "id": "genius-lab-radio",
+        "title": "GENIUS LAB RADIO",
+        "start": 0,
+        "end": 120
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 120,
+        "end": 180
+      },
+      {
+        "id": "soundboard-feed",
+        "title": "The Soundboard Feed",
+        "start": 180,
+        "end": 240
+      },
+      {
+        "id": "emotional-independence",
+        "title": "Emotional Independence",
+        "start": 240,
+        "end": 300
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 300,
+        "end": 420
+      },
+      {
+        "id": "wayback-machine",
+        "title": "The Wayback Machine",
+        "start": 420,
+        "end": 480
+      },
+      {
+        "id": "my-apartment-above-deli",
+        "title": "From My Apartment Above The Deli",
+        "start": 480,
+        "end": 540
+      },
+      {
+        "id": "out-archives",
+        "title": "Out of the Archives",
+        "start": 540,
+        "end": 600
+      },
+      {
+        "id": "k-week",
+        "title": "K-Week",
+        "start": 600,
+        "end": 660
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 660,
+        "end": 690
+      },
+      {
+        "id": "graphic-ear",
+        "title": "Graphic Ear",
+        "start": 690,
+        "end": 780
+      },
+      {
+        "id": "damaged-reflections",
+        "title": "Damaged Reflections",
+        "start": 780,
+        "end": 840
+      },
+      {
+        "id": "judgmental-lectures",
+        "title": "Judgmental Lectures",
+        "start": 840,
+        "end": 900
+      },
+      {
+        "id": "culture-bubbles",
+        "title": "Culture Bubbles",
+        "start": 900,
+        "end": 960
+      },
+      {
+        "id": "phat",
+        "title": "PHAT!",
+        "start": 960,
+        "end": 1020
+      },
+      {
+        "id": "no-bones",
+        "title": "no bones",
+        "start": 1020,
+        "end": 1080
+      },
+      {
+        "id": "headspace",
+        "title": "Headspace",
+        "start": 1080,
+        "end": 1140
+      },
+      {
+        "id": "joe-frank-hour",
+        "title": "The Joe Frank Hour",
+        "start": 1140,
+        "end": 1200
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 1200,
+        "end": 1440
+      }
+    ],
+    [
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 0,
+        "end": 180
+      },
+      {
+        "id": "reggae-yard",
+        "title": "Reggae Yard",
+        "start": 180,
+        "end": 300
+      },
+      {
+        "id": "kryptic-pop-thrills",
+        "title": "Kryptic Pop Thrills",
+        "start": 300,
+        "end": 360
+      },
+      {
+        "id": "numbers",
+        "title": "Numbers",
+        "start": 360,
+        "end": 480
+      },
+      {
+        "id": "mouth-sounds",
+        "title": "Mouth Sounds",
+        "start": 480,
+        "end": 540
+      },
+      {
+        "id": "music-my-girlfriend",
+        "title": "Music Is My Girlfriend",
+        "start": 540,
+        "end": 600
+      },
+      {
+        "id": "fix",
+        "title": "The Fix",
+        "start": 600,
+        "end": 660
+      },
+      {
+        "id": "laffeyett-cafe",
+        "title": "Laffeyett Cafe",
+        "start": 660,
+        "end": 780
+      },
+      {
+        "id": "afreesol-radio",
+        "title": "AfreeSōl Radio",
+        "start": 780,
+        "end": 840
+      },
+      {
+        "id": "live-585",
+        "title": "Live From the 585",
+        "start": 840,
+        "end": 960
+      },
+      {
+        "id": "sound-test",
+        "title": "Sound Test",
+        "start": 960,
+        "end": 1020
+      },
+      {
+        "id": "witching-hour",
+        "title": "The Witching Hour",
+        "start": 1020,
+        "end": 1080
+      },
+      {
+        "id": "long-period-transients",
+        "title": "Long-Period Transients",
+        "start": 1080,
+        "end": 1200
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 1200,
+        "end": 1440
+      }
+    ],
+    [
+      {
+        "id": "soul-monologue",
+        "title": "The Soul Monologue",
+        "start": 0,
+        "end": 120
+      },
+      {
+        "id": "gospel-hours-power-pastorcd",
+        "title": "Gospel Hours of Power With PastorCD",
+        "start": 120,
+        "end": 240
+      },
+      {
+        "id": "roc-soup",
+        "title": "ROC Soup",
+        "start": 240,
+        "end": 300
+      },
+      {
+        "id": "popular-music-unpopular-people",
+        "title": "Popular Music for Unpopular People",
+        "start": 300,
+        "end": 420
+      },
+      {
+        "id": "mixed-messages-radio",
+        "title": "Mixed Messages Radio",
+        "start": 420,
+        "end": 480
+      },
+      {
+        "id": "sharkey-spices-top-pops",
+        "title": "Sharkey Spice's Top of the Pops",
+        "start": 480,
+        "end": 540
+      },
+      {
+        "id": "nerdio",
+        "title": "Nerdio",
+        "start": 540,
+        "end": 600
+      },
+      {
+        "id": "45-club",
+        "title": "The 45 Club",
+        "start": 600,
+        "end": 660
+      },
+      {
+        "id": "cosmik-ark",
+        "title": "Cosmik Ark",
+        "start": 660,
+        "end": 720
+      },
+      {
+        "id": "obsolete-transmissions",
+        "title": "Obsolete Transmissions",
+        "start": 720,
+        "end": 780
+      },
+      {
+        "id": "all-systems-open",
+        "title": "All Systems Open",
+        "start": 780,
+        "end": 900
+      },
+      {
+        "id": "warrior-sounds",
+        "title": "Warrior Sounds",
+        "start": 900,
+        "end": 1020
+      },
+      {
+        "id": "high-pitched-cavitation",
+        "title": "High Pitched Cavitation",
+        "start": 1020,
+        "end": 1080
+      },
+      {
+        "id": "other-aspects",
+        "title": "Other Aspects",
+        "start": 1080,
+        "end": 1140
+      },
+      {
+        "id": null,
+        "title": "Way Out Radio",
+        "start": 1140,
+        "end": 1440
+      }
+    ]
+  ]
+}

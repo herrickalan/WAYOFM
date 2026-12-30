@@ -1,3 +1,6 @@
+import { stationLayout } from '../../src/services/stationLayout';
+import programs from "../../data/programs.json";
+import schedule from "../../data/schedule.json";
 import { test, expect, type Page } from '@playwright/test';
 
 declare global { interface Window { __wayoTestAudios: HTMLAudioElement[] } }
@@ -22,13 +25,13 @@ test('native navigation and station pages use the requested destinations', async
   await page.goto('/');
   await expect(page.getByText('A little different.')).toBeVisible();
   await page.getByRole('button', { name: 'Show Guide', exact: true }).click();
-  await expect(page.locator('iframe')).toHaveAttribute('src', 'https://wayofm.org/shows/all');
+  await expect(page.getByText('Program guide')).toBeVisible();
   await expect(page.getByRole('button', { name: 'WAYO home' })).toBeVisible();
   for (const name of ['Listen', 'Explore', 'Archives', 'Community']) await expect(page.getByRole('tab', { name, exact: true })).toBeVisible();
   await page.getByRole('button', { name: 'Back to Listen' }).click();
   await page.getByRole('tab', { name: 'Explore' }).click();
   await page.getByRole('button', { name: 'Schedule', exact: true }).click();
-  await expect(page.locator('iframe')).toHaveAttribute('src', 'https://wayofm.org/schedule/day');
+  await expect(page.getByText(/Each day starts/)).toBeVisible();
   await page.getByRole('button', { name: 'Back to Explore' }).click();
   await page.getByRole('tab', { name: 'Community' }).click();
   await expect(page.getByText('1237 E Main St', { exact: false })).toBeAttached();
@@ -56,12 +59,13 @@ test('browsing the station website keeps Home and tabs on screen and blocks brow
   });
   await page.goto('/');
   await page.getByRole('button', { name: 'Show Guide', exact: true }).click();
+  await page.getByText('View on wayofm.org', { exact: false }).click();
   await page.frameLocator('iframe').getByRole('link', { name: 'Station news', exact: true }).click();
   await expect(page.frameLocator('iframe').getByText('Station news fixture')).toBeVisible();
   await page.frameLocator('iframe').getByRole('link', { name: 'Popup contact' }).click();
   await page.frameLocator('iframe').getByRole('link', { name: 'Replace app' }).click();
   await expect(page.getByRole('button', { name: 'Home', exact: true })).toBeInViewport();
-  await expect(page.getByRole('button', { name: 'Back to Listen' })).toBeInViewport();
+  await expect(page.getByRole('button', { name: 'Back to Show Guide' })).toBeInViewport();
   for (const name of ['Listen', 'Explore', 'Archives', 'Community']) await expect(page.getByRole('tab', { name, exact: true })).toBeInViewport();
   expect(context.pages()).toHaveLength(1);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(320);
@@ -83,6 +87,7 @@ test('website browsing retains live-radio controls and pausing does not close th
   await page.getByRole('button', { name: 'Play live radio', exact: true }).click();
   await expect(page.getByRole('button', { name: 'Pause live radio' })).toBeVisible();
   await page.getByRole('button', { name: 'Show Guide', exact: true }).click();
+  await page.getByText('View on wayofm.org', { exact: false }).click();
   await expect(page.getByRole('button', { name: 'Pause broadcast' })).toBeVisible();
   await page.getByRole('button', { name: 'Pause broadcast' }).click();
   await expect(page.locator('iframe')).toHaveAttribute('src', 'https://wayofm.org/shows/all');
@@ -313,4 +318,91 @@ test('the supplied rocket is visible on the app loading screen', async ({ page }
   try { await expect(page.getByRole('img', { name: 'WAYO rocket loading image' })).toBeVisible(); }
   finally { release(); }
   await expect(page.getByText('A little different.', { exact: false })).toBeVisible();
+});
+
+test('published guide survives an unavailable feed after reload', async ({ page }) => {
+  const shows = programs.shows.map((show, i) => i ? show : { ...show, title: 'New broadcast' });
+  let offline = false;
+  await page.route('**/data/*.json', route => offline ? route.abort() :
+    route.fulfill({ json: route.request().url().endsWith('programs.json') ? { ...programs, shows } : schedule }));
+  for (const state of [false, true]) {
+    offline = state;
+    await page.goto('/');
+    await page.getByRole('button', { name: 'Show Guide', exact: true }).click();
+    await page.getByRole('textbox').fill('new broadcast');
+    await expect(page.getByText('New broadcast', { exact: true })).toBeVisible();
+    if (offline) await expect(page.getByText(/offline copy/)).toBeVisible();
+    else await page.waitForFunction(() => Object.keys(localStorage).some(k => k.startsWith('wayo.guide')));
+  }
+});
+
+test('schedule changes days and links back from show details offline fallback', async ({ page }) => {
+  await page.route('**/data/*.json', route => route.abort());
+  await page.route('https://wayofm.org/**', route => route.fulfill({ body: 'Program details' }));
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Today’s Schedule' }).click();
+  await page.getByRole('button', { name: 'Sun', exact: true }).click();
+  await expect(page.getByText(/offline copy/)).toBeVisible();
+  const show = schedule.days[0]!.find(slot => slot.id)!;
+  await page.getByText(show.title, { exact: true }).first().click();
+  await expect(page.locator('iframe')).toHaveCount(0);
+  await expect(page.getByRole('heading', { name: programs.shows.find(p => p.id === show.id)!.title, exact: true })).toBeVisible();
+  await page.getByRole('button', { name: 'Back to Schedule' }).click();
+  await expect(page.getByText(show.title, { exact: true }).first()).toBeVisible();
+});
+
+test('guide and schedule render when the iPhone formatter omits the hour', async ({ page }) => {
+  await page.addInitScript(() => {
+    Intl.DateTimeFormat.prototype.formatToParts = () => [{ type: 'weekday', value: 'Sun' }];
+  });
+  await page.route('**/data/*.json', route => route.abort());
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Show Guide', exact: true }).click();
+  await expect(page.getByText('Program guide')).toBeVisible();
+  await page.getByRole('button', { name: 'Back to Listen' }).click();
+  await page.getByRole('button', { name: 'Today’s Schedule' }).click();
+  await expect(page.getByText(/Each day starts/)).toBeVisible();
+  await page.getByRole('button', { name: 'Sun', exact: true }).click();
+  await expect(page.getByText(schedule.days[0]![0]!.title, { exact: true }).first()).toBeVisible();
+});
+
+test('show details and Live at WAYO use app navigation and play performances', async ({ page }) => {
+  await page.route('**/data/*.json', route => route.abort());
+  await page.route('https://www.youtube.com/**', route => route.fulfill({ body: 'Video' }));
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Show Guide', exact: true }).click();
+  const show = programs.shows.find(item => item.hosts && item.description)!;
+  await page.getByText(show.title, { exact: true }).first().click();
+  await expect(page.getByText('Hosted by ' + show.hosts)).toBeVisible();
+  await expect(page.locator('iframe')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Back to Show Guide' }).click();
+  await page.getByRole('button', { name: 'Back to Listen' }).click();
+  await page.getByRole('button', { name: 'Live at WAYO', exact: true }).click();
+  await expect(page.locator('iframe')).toHaveCount(0);
+  const video = programs.shows.find(item => item.id === 'live-wayo')!.videos![0]!;
+  await page.getByRole('button', { name: 'Play ' + video.title, exact: true }).click();
+  await expect(page.locator('iframe')).toHaveAttribute('src', new RegExp('/embed/' + video.id));
+});
+
+test('station articles have no site navigation', async ({ page }) => {
+  await page.route('**/data/*.json', route => route.abort());
+  await page.goto('/');
+  await page.getByRole('tab', { name: 'Explore' }).click();
+  for (const name of ['News', 'About WAYO', 'Supporters']) {
+    await page.getByRole('button', { name, exact: true }).click();
+    const article = page.frameLocator('iframe');
+    await expect(article.locator('main h1')).toBeVisible();
+    await expect(article.locator('.site-header,.main-nav,.site-footer')).toHaveCount(0);
+    await page.getByRole('button', { name: 'Back to Explore' }).click();
+  }
+});
+
+test('native layout script keeps show headers and pagination on station pages', async ({ page }) => {
+  await page.addInitScript({ content: stationLayout });
+  await page.route('https://wayofm.org/**', route => route.fulfill({ contentType: 'text/html',
+    body: '<header class="site-header">Navigation</header><main><header class="show-head">Show</header><nav>Older</nav></main>' }));
+  await page.goto('https://wayofm.org/news');
+  await expect(page.locator('.site-header')).toBeHidden();
+  await expect(page.locator('.show-head')).toBeVisible();
+  await expect(page.locator('nav')).toBeVisible();
 });

@@ -1,3 +1,4 @@
+import { stationLayout } from '../services/stationLayout';
 import React, { useEffect, useRef, useState } from 'react';
 import { Linking, Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { WebView } from 'react-native-webview';
@@ -26,7 +27,7 @@ export default function PageViewer({ page, onClose, onError, backLabel, onHome, 
   const [videoIndex, setVideoIndex] = useState(0);
   const [popupUrl, setPopupUrl] = useState<string | null>(null);
   const [canGoBack, setCanGoBack] = useState(false);
-  const webview = useRef<WebView>(null);
+  const webview = useRef<WebView<object>>(null);
   const documentUrl = useRef(page.url);
   const website = !isMediaPage(page);
   const video = page.videos?.[videoIndex];
@@ -42,7 +43,9 @@ export default function PageViewer({ page, onClose, onError, backLabel, onHome, 
     <Icon name="wifi-off" size={36} /><Text style={s.message}>This {website ? 'page' : 'player'} could not be loaded. Check your connection and try again.</Text>
     <Button title="Try again" onPress={() => { if (website) setPopupUrl(documentUrl.current); setFailure(false); setVersion(v => v + 1); }} />
     <Button title="Open in browser" kind="light" onPress={() => void openExternal(browserUrl).catch(() => onError('Could not open the browser.'))} />
-  </ScrollView> : <WebView ref={webview} key={`${url}-${version}`} source={source} style={{ flex: 1, minHeight: 0 }} startInLoadingState
+  </ScrollView> : <WebView<object> ref={webview} key={`${url}-${version}`} source={source} style={{ flex: 1, minHeight: 0 }} startInLoadingState
+    injectedJavaScriptBeforeContentLoaded={website ? stationLayout : undefined}
+    injectedJavaScript={website ? stationLayout : undefined}
     renderLoading={() => <View style={s.loading}><LoadingScreen label={website ? 'Loading WAYO…' : 'Loading the player…'} /></View>}
     onError={() => setFailure(true)}
     onLoadStart={event => { if (event.nativeEvent.url.startsWith('https://')) documentUrl.current = event.nativeEvent.url; }}

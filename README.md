@@ -1,25 +1,35 @@
 # WAYO 104.3FM
 
-A native iPhone and Android radio app built with **Expo SDK 57**, React Native 0.86.3, React 19.2.3, and TypeScript. The radio workflow takes inspiration from DFM’s live listening, programming, archive, and community navigation, with WAYO’s own branding and destinations.
+A native iPhone and Android radio app built with **Expo SDK 58**, React Native 0.88.2, React 19.3.0, and TypeScript. The radio workflow takes inspiration from DFM’s live listening, programming, archive, and community navigation, with WAYO’s own branding and destinations.
 
 ## Download from GitHub
 
-Use **Code → Download ZIP** to download this repository, or download [the complete app source ZIP](https://github.com/herrickalan/WAYOFM/raw/refs/heads/main/downloads/WAYO-SDK57-source.zip). The app source ZIP includes the generated Swift iOS and Kotlin Android projects as well as the shared app source, assets, and build instructions. It contains source code, not an installable APK or IPA.
-
-The repository tree keeps generated `ios/` and `android/` directories out of version control; regenerate them with `npm run prebuild -- --no-install`, or use the included source ZIP.
+Use **Code → Download ZIP** for the latest source. Run `npm ci` and `npm run prebuild -- --no-install` to generate native projects. The older archive in downloads predates the offline guide.
 
 ## Included
 
 - **Listen:** native live audio, persistent player, pause/resume at the live edge, startup and playback-stall detection, up to two automatic reconnects, connection cancellation, manual retry and website fallback. Background audio and lock-screen controls are configured for native development/production builds.
 - **Watch:** Mixcloud Live, archived episodes, and YouTube players stay within WAYO’s main layout, with its header, live controls, and all four tabs visible. Labeled **Back** and **Home** buttons return to the previous screen or Listen. YouTube includes three station-featured Live at WAYO performances and a video picker, available from Listen and Community. Opening media pauses live radio; leaving its screen stops the embedded player.
-- **Explore:** Live at WAYO, Show Guide, daily Schedule, About, News, and Supporters. These station-maintained pages fill the app’s content area using WebView, keeping content current while WAYO’s header, tabs, Back, Home, and live-radio controls stay visible. The native website view also provides Previous page and Reload controls.
+- **Explore** includes a searchable program guide, a seven-day Eastern schedule and links to WAYO’s station pages.
 - **Archives:** live Mixcloud API data, episode artwork, dates and durations, search across loaded episodes, pagination, and Mixcloud’s embedded episode player. Live radio pauses before watching video or playing an archive. No sample episodes are shipped in the app.
 - **Community:** in-app volunteering and subscription pages; browser-based donation and DJ application; call, SMS, email, social accounts, map directions, and full studio/mailing/inquiry information.
 - **Branding:** the original `weblogo_trans.png` logo and supplied `wowee-progress.png` rocket, bundled locally. The rocket appears during app startup, archive loading, and native page/player loading, and is configured as the native launch image.
 
+## Publish the program guide
+
+After the changes reach public main, use **Actions → Publish WAYO guide → Run workflow** on main each week and after programming changes. It imports [the directory](https://wayofm.org/shows/all) and [current week](https://wayofm.org/schedule), validates them, and pushes the three JSON files. This requires Actions write access to main. With branch protection, run `npm ci` and `npm run guide` locally with Node 24 and curl, review the data diff and merge all three files through a pull request.
+
+The app downloads programs.json and schedule.json from https://raw.githubusercontent.com/herrickalan/WAYOFM/main/data whenever the guide or schedule opens and on Refresh. Allow several minutes for CDN caching. No Expo build or release is required for data changes. To use your own host, set EXPO_PUBLIC_GUIDE_URL before the initial build and run `npm run guide -- /path/to/public/directory` to write directly to a served directory. Enable HTTPS and cross-origin GET for web clients.
+
+The program and schedule files share an ISO timestamp in version. Keep it identical across a publication. The schedule is Sunday through Saturday in Rochester, with start and end measured in minutes from 6 AM. Null IDs represent automation. The importer reads the station’s grid scale and rejects gaps, overlaps and missing program references. Check the displayed date range if the website is stale. Recheck the selectors in scripts/publish.ts if the station changes its HTML.
+
+The app stores the last valid pair together on the device. A bundled snapshot covers first launch without a connection. Program details and Live at WAYO performance titles come from programs.json. The importer reads the show descriptions, hosts, artwork paths and Live at WAYO video IDs from the station. Playback, artwork and full episode pages require internet.
+
+On iOS and Android the app loads station articles directly and hides the website header, footer and duplicate player. On web the News, About and Supporters views use sandboxed article snapshots from pages.json, refreshed by the same publishing command. Publish pages.json alongside programs.json and schedule.json. The web client needs its app shell loaded before offline data is available.
+
 ## Run
 
-Use Node.js 22.13+ (Node 24 was used here) and npm.
+Use Node.js 22.13+ (22.x), 24.3+ (24.x), or 26+ (Node 24 was used here) and npm.
 
 Install **Expo Go** on your phone and open a terminal in the downloaded app folder containing `package.json`:
 
@@ -46,7 +56,7 @@ npx expo start --go --tunnel
 
 Expo may ask to install its ngrok tunnel helper; follow the CLI prompt. Tunnel startup needs Internet access and must print a reachable URL before scanning. Expo’s offline CLI mode cannot be used with `--tunnel`; unset `EXPO_OFFLINE` if you previously set it. Cloud network policy can also block tunnel destinations, so use a local computer when cloud tunneling is unavailable.
 
-Use an SDK 57 compatible Expo Go installation for a quick foreground smoke test. If Expo Go reports an SDK mismatch, update it. Use an installed native development build for background audio, Android media notifications, and lock-screen controls: `npm run start:dev`. Expo Go’s native settings do not substitute for testing the app’s own native binary.
+Use an SDK 58-compatible Expo Go installation for a quick foreground smoke test. If Expo Go reports an SDK mismatch, update it. Rebuild any SDK 57 development client with SDK 58 before connecting. Use an installed native development build for background audio, Android media notifications, and lock-screen controls: `npm run start:dev`. Expo Go’s native settings do not substitute for testing the app’s own native binary.
 
 To use updates, run `git pull` in a Git clone, or download the latest source ZIP into a fresh folder. Then run `npm ci` and `npx expo start --go --clear`, reopen Expo Go, and scan the new QR code. The rocket loading view runs inside the app; Expo Go controls its own initial launch screen. Test the configured native rocket launch screen with a WAYO development or production build.
 
@@ -121,14 +131,14 @@ The two images match the supplied artwork and were copied without modification. 
 ## Validation
 
 ```sh
-npm run check                 # TypeScript and 25 service/player/navigation tests
+npm run check                 # TypeScript and service/player/navigation/guide tests
 npm run export                # iOS, Android, and web production bundles
-npm run test:e2e              # web export and 14 mobile-viewport browser tests
+npm run test:e2e              # web export and mobile-viewport browser tests
 ```
 
 In the cloud, set the cache/Expo variables above before export/e2e commands. Browser tests require Python 3 and Chromium. This machine provides `/usr/bin/chromium`; set `CHROMIUM_PATH` for a different installation. Playwright automatically serves the export during testing. Fixture data/audio are test-only and do not ship in the application.
 
-The current implementation passed the type check, all 25 service/player/navigation tests, and all 14 browser tests. The iOS/Android/web bundles exported successfully, and both native projects generated successfully. Player regressions cover hung preparation/resolution, frozen playback clocks, buffering, retry limits, cancellation, system pause/resume, background timer suspension, provider link conversion, app-launch rejection, and the native Watch page’s initial load/canonical redirects. Website policy tests cover initial loads, HTTPS browsing/popups, media handoff, and station-only URL routing. Browser tests verify website and player return paths, visible header/tabs during browsing, internal website links, Volunteer/Subscribe/Contact destinations, containment of popup/top-level escape attempts, archive search preservation, fixture audio playback, live-radio controls while browsing, stall recovery, video selection, and loading artwork at 320 × 568 and 390 × 844. The public archive API returned current WAYO episodes. On October 11, 2026, a 20-second station-stream probe returned HTTP 200 and continuous, decodable 192 kbps stereo MP3, and the Mixcloud Live page and its trailing-slash redirect returned HTTP 200. The Show Guide returned HTTP 200 with its SAMEORIGIN browser framing policy. These checks verify endpoints at that time, not playback or browsing on a phone. Browser UI checks use page/player fixtures; the cloud proxy also blocks YouTube. Native iPhone/Android website history controls, provider playback on devices, and signed binaries remain untested.
+Signed binaries and physical device playback require separate testing.
 
 ## Cloud environment
 
